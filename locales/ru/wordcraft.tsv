@@ -2875,3 +2875,55 @@ template	Letter	Письмо
 	{chars} characters (no spaces)	Знаков без пробелов: {chars}
 	{selected} of {chars} characters	Выделено знаков: {selected} из {chars}
 	{selected} of {chars} characters (no spaces)	Выделено знаков без пробелов: {selected} из {chars}
+
+# Russian interface coverage for WordCraft.
+	Above/below	Выше или ниже
+	Auto orientation	Автоматическая ориентация
+	Bookmark text	Текст закладки
+	Bright Green	Ярко-зелёный
+	Brighter +20%	Ярче на 20 %
+	Brightness, contrast and sharpness	Яркость, контрастность и резкость
+	Close Document	Закрыть документ
+	Dark Blue	Тёмно-синий
+	Dark Red	Тёмно-красный
+	Dark Yellow	Тёмно-жёлтый
+	Darker −20%	Темнее на 20 %
+	East	Восток
+	Emphasis Mark	Знак выделения
+	Entire caption	Подпись целиком
+	Full Saturation 100%	Полная насыщенность: 100 %
+	Gray 0%	Оттенки серого: 0 % насыщенности
+	Gray-25%	Серый 25 %
+	Gray-50%	Серый 50 %
+	Install Language Pack	Установить языковой пакет
+	Item Color	Цвет элемента
+	Language Packs	Языковые пакеты
+	Less Contrast −20%	Меньше контраста на 20 %
+	Missing Fonts	Недостающие шрифты
+	More Contrast +20%	Больше контраста на 20 %
+	Muted 50%	Приглушённые цвета: 50 %
+	No Scaling	Без масштабирования
+	Only label and number	Только метка и номер
+	Page number	Номер страницы
+	Picture transparency	Прозрачность рисунка
+	Reading Page Color	Цвет страницы в режиме чтения
+	Recover documents	Восстановить документы
+	Remove Language Pack	Удалить языковой пакет
+	Rounded	Скруглённые углы
+	Saturation and recolor	Насыщенность и перекрашивание
+	Scale Font Sizes	Масштабировать размеры шрифта
+	Select Canvas Member	Выбрать объект на полотне
+	Simple Frame	Простая рамка
+	Soft Edge	Мягкие края
+	Styles Pane Position	Расположение области стилей
+	Teal	Сине-зелёный
+	Thick Frame	Толстая рамка
+	Thin	Тонкая
+	Turquoise	Бирюзовый
+	Vivid 200%	Насыщенные цвета: 200 %
+	Word sources	Источники Word
+numerals	Arabic	Арабские
+numerals	Context	По контексту
+numerals	Hindi	Хинди
+numerals	System	Системные
+spacing	Open	Свободный
