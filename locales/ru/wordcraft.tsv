@@ -2927,3 +2927,193 @@ numerals	Context	По контексту
 numerals	Hindi	Хинди
 numerals	System	Системные
 spacing	Open	Свободный
+
+# Russian interface coverage for WordCraft.
+	1.5 lines	Полуторный
+	3D Models	3D-модели
+	About {app}	О программе {app}
+	Add Blank Paragraphs Between	Добавить пустые абзацы между абзацами
+	Add Note	Добавить заметку
+	Add/Edit Bibliography	Добавить или изменить библиографию
+	Add/Edit Citation	Добавить или изменить ссылку на источник
+	After text	После текста
+	All done. We made {n} replacements.	Готово. Число замен: {n}.
+	All releases are listed at	Все выпуски доступны по адресу
+	An integer between {low} and {high} is required. Closest value inserted.	Требуется целое число от {low} до {high}. Подставлено ближайшее допустимое значение.
+	Back	Назад
+	Before text	Перед текстом
+	Block Authors	Заблокировать авторов
+	Borders:	Границы:
+	Bottom left	Внизу слева
+	Bottom right	Внизу справа
+	Cannot auto-update this installation type. Please download manually.	Это издание не обновляется автоматически. Скачайте обновление вручную.
+	Case-sensitive	С учётом регистра
+	Centimetres	Сантиметры
+	Centre	По центру
+	Change view	Изменить вид
+	Characters per line	Знаков в строке
+	Check Now	Проверить сейчас
+	Checking for updates…	Проверка обновлений…
+	Clear Highlighting	Снять выделение цветом
+	Clear search	Очистить поиск
+	Close {name}	Закрыть {name}
+	Close {tab}	Закрыть вкладку {tab}
+	Collapse the Ribbon	Свернуть ленту
+	Convert Indents to Spaces	Заменить отступы пробелами
+	Convert Line Breaks to Paragraphs	Преобразовать разрывы строк в абзацы
+	Convert Spaces to Indentation	Преобразовать пробелы в отступы
+	Couldn't save preferences: {error}. Retrying…	Не удалось сохранить настройки: {error}. Повторная попытка…
+	Create New Document from Current State	Создать документ из текущего состояния
+	Create New Snapshot	Создать снимок состояния
+	Created	Создано
+	Default font	Шрифт по умолчанию
+	Delete Blank Paragraphs	Удалить пустые абзацы
+	Delete Blank Paragraphs in the Whole Document	Удалить пустые абзацы во всём документе
+	Delete Current State	Удалить текущее состояние
+	Delete Previous Sentence	Удалить предыдущее предложение
+	Document Fonts	Шрифты документа
+	Document Preferences	Настройки документа
+	Document Setup	Параметры документа
+	Document Tabs	Вкладки документов
+	Document background	Фон документа
+	Don't Replace	Не заменять
+	Don't show again	Больше не показывать
+	E-mail Address	Адрес электронной почты
+	E-mail address:	Адрес электронной почты:
+	Edit Hyperlink	Изменить гиперссылку
+	Endnote Mark	Знак концевой сноски
+	Error! Bookmark not defined.	Ошибка! Закладка не определена.
+	Error! Reference source not found.	Ошибка! Источник ссылки не найден.
+	Facing Pages	Развороты
+	Files you open show here.	Здесь появятся открытые вами файлы.
+	Find options	Параметры поиска
+	Find text	Найти текст
+	Find whole words only	Искать только слова целиком
+	Fit One Page	Уместить на одной странице
+	Flat OpenDocument Text (*.fodt)	Текст OpenDocument, плоский XML (*.fodt)
+	Font Preview Size	Размер предпросмотра шрифтов
+	Font Technology	Технология шрифта
+	Font information is loading.	Загружаются сведения о шрифте.
+	Font preview: {family}	Предпросмотр шрифта: {family}
+	Footer Margin	Отступ до нижнего колонтитула
+	Footnote Mark	Знак сноски
+	Get Add-ins	Получить надстройки
+	Hanging	Выступ
+	Header Margin	Отступ до верхнего колонтитула
+	Highlight All	Выделить все совпадения
+	Hyphens	Переносы
+	Ink Equation	Ввести формулу от руки
+	Ink to Math	Преобразовать рукописный ввод в формулу
+	Insert Blank Paragraphs Between	Вставить пустые абзацы между абзацами
+	Installing…	Установка…
+	Join Lines	Объединить строки
+	Language packs aren't available in the browser	Языковые пакеты недоступны в браузере
+	Larger Thumbnails	Увеличить миниатюры
+	Last Opened	Последнее открытие
+	Lines per page	Строк на странице
+	Link Text Box	Связать текстовые поля
+	Loading fonts…	Загрузка шрифтов…
+	Looking for files…	Поиск файлов…
+	Markdown Source Text	Исходный текст Markdown
+	Menu	Меню
+	Menu bar	Строка меню
+	Merge to New Document	Выполнить слияние в новый документ
+	Merge to Printer	Выполнить слияние на принтер
+	Next Screen	На экран вперёд
+	No errors	Ошибок нет
+	No file picker is available here.	Выбор файла здесь недоступен.
+	No files	Нет файлов
+	No history	История пуста
+	No matches	Совпадений нет
+	No matches found.	Совпадений не найдено.
+	No matching settings	Нет подходящих настроек
+	No properties	Нет свойств
+	Not installed	Не установлено
+	Note	Заметка
+	Number of Pages	Число страниц
+	Online Pictures	Изображения из Интернета
+	Online Video	Видео из Интернета
+	Open {app}	Открыть {app}
+	OpenDocument Text Template (*.ott)	Шаблон текста OpenDocument (*.ott)
+	Opening {name}…	Открытие {name}…
+	Page {page} of {count}	Страница {page} из {count}
+	Paper size	Размер бумаги
+	Paste as Nested Table	Вставить как вложенную таблицу
+	Pick a date	Выбрать дату
+	Pin Folder…	Закрепить папку…
+	Pin the folders you open often.	Закрепляйте папки, которые часто открываете.
+	Pinned Folders	Закреплённые папки
+	Pinned folder	Закреплённая папка
+	Preferences can't be saved	Не удаётся сохранить настройки
+	Preferences saved	Настройки сохранены
+	Preferences were reset; the unreadable file was kept as {path}.	Настройки сброшены. Нечитаемый файл сохранён как {path}.
+	Preferences won't be saved: {reason}	Настройки не будут сохранены: {reason}
+	Preview failed	Не удалось показать предпросмотр
+	Previous Screen	На экран назад
+	Recent file	Недавний файл
+	Release Notes	Примечания к выпуску
+	Remove Extra Spaces	Удалить лишние пробелы
+	Remove Extra Spaces in the Whole Document	Удалить лишние пробелы во всём документе
+	Remove Leading Spaces	Удалить пробелы в начале строк
+	Remove Leading Spaces in the Whole Document	Удалить пробелы в начале строк во всём документе
+	Remove Line Breaks	Удалить разрывы строк
+	Remove Link	Удалить ссылку
+	Remove {name} from Recent	Убрать {name} из недавних файлов
+	Replace & Find	Заменить и найти далее
+	Replace Fonts	Заменить шрифты
+	Replace With	Заменить на
+	Replace…	Заменить…
+	Reset Interface Size	Сбросить масштаб интерфейса
+	Reset Section	Сбросить раздел
+	Reset to default	Восстановить значение по умолчанию
+	Reset to default: {value}	Восстановить значение по умолчанию: {value}
+	Restart to Update	Перезапустить для обновления
+	Ribbon menu	Меню ленты
+	Sample Text	Образец текста
+	Save and Update	Сохранить и обновить
+	Saving your work…	Сохранение изменений…
+	Screen Paper Color	Цвет страницы на экране
+	Screen Text Smoothing	Сглаживание текста на экране
+	ScreenTip:	Подсказка:
+	Scroll bars	Полосы прокрутки
+	Search commands	Поиск команд
+	Search commands, tools and panels…	Поиск команд, инструментов и панелей…
+	Search menus	Поиск по меню
+	Search settings	Поиск настроек
+	Searching… {s}/{p}	Поиск… {s}/{p}
+	Section direction	Направление текста в разделе
+	Show in one column	Показать в один столбец
+	Show in two columns	Показать в два столбца
+	Show less	Показать меньше
+	Show more	Показать больше
+	Show replace	Показать параметры замены
+	Skip Tour	Пропустить знакомство
+	Smaller Thumbnails	Уменьшить миниатюры
+	Some preferences were reset	Некоторые настройки сброшены
+	Spacing after	Интервал после
+	Spacing before	Интервал перед
+	Split Lines into Paragraphs	Разбить строки на абзацы
+	Subject:	Тема:
+	Subpixel (LCD)	Субпиксельное (ЖК-экран)
+	Table Row Border	Граница строки таблицы
+	Table style preview	Предпросмотр стиля таблицы
+	The file is missing	Файл отсутствует
+	The picture could not be read	Не удалось прочитать изображение
+	The update check failed.	Не удалось проверить наличие обновлений.
+	The update could not be installed: {reason}	Не удалось установить обновление: {reason}
+	The update is installed. Close {app} to finish; it restarts by itself.	Обновление установлено. Закройте {app}, чтобы завершить установку. Программа запустится сама.
+	These settings aren't available yet.	Эти настройки пока недоступны.
+	These settings can't be applied yet.	Эти настройки пока нельзя применить.
+	This is not a valid regular expression	Недопустимое регулярное выражение
+	Unlink Citations	Разорвать связь со ссылками на источники
+	Unpin	Открепить
+	Unpin {name}	Открепить {name}
+	Update and Restart	Обновить и перезапустить
+	Update automatically	Обновлять автоматически
+	Update available	Доступно обновление
+	Update checks are turned off in {app}.	В {app} отключена проверка обновлений.
+	Update ready. Close {app} to install it.	Обновление готово. Закройте {app}, чтобы установить его.
+	Updates have not been checked yet.	Проверка обновлений ещё не проводилась.
+	Variable fonts	Вариативные шрифты
+	What's New	Что нового
+	Whole words only	Только слова целиком
