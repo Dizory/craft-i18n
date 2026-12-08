@@ -2603,3 +2603,275 @@ preview	Title	Пример
 @msg	a diagram holds at most {MAX_ITEMS} items	схема может содержать не более {MAX_ITEMS} элементов
 @msg	unknown decorative text style `{id}`	неизвестный стиль декоративного текста `{id}`
 	select a shape or decorative text first	сначала выберите фигуру или декоративный текст
+
+# Russian interface coverage for WordCraft.
+	B4 (JIS)   10.12" × 14.33"	B4 (JIS)   10,12″ × 14,33″
+	B5 (JIS)   7.17" × 10.12"	B5 (JIS)   7,17″ × 10,12″
+	Envelope #10   4.12" × 9.50"	Конверт № 10   4,12″ × 9,50″
+	Envelope DL   4.33" × 8.66"	Конверт DL   4,33″ × 8,66″
+	Executive   7.25" × 10.50"	Executive   7,25″ × 10,50″
+	Legal   8.50" × 14.00"	Legal   8,50″ × 14,00″
+template	Letter	Письмо
+	Letter   8.50" × 11.00"	Letter   8,50″ × 11,00″
+	Limit and	Предел и
+	Log	Логарифм
+	Statement   5.50" × 8.50"	Statement   5,50″ × 8,50″
+	Style: APA	Стиль: APA
+	Tabloid   11.00" × 17.00"	Tabloid   11,00″ × 17,00″
+	Wildcards (regex)	Подстановочные знаки (регулярные выражения)
+	➕ New comment	➕ Новый комментарий
+	📂  Browse…	📂  Обзор…
+	Restore opens an unsaved copy. Your original file stays unchanged.	При восстановлении откроется несохранённая копия. Исходный файл не изменится.
+	Recovery is disabled while this document has a password.	Восстановление отключено, пока документ защищён паролем.
+	Local recovery is unavailable or still loading.	Локальные копии недоступны или ещё загружаются.
+	No recovery copies.	Копий для восстановления нет.
+	Recovery copy	Копия для восстановления
+	Discard…	Удалить копию…
+	Continue without restoring	Продолжить без восстановления
+	Advanced Properties…	Дополнительные свойства…
+	View and edit the document's custom properties.	Просмотр и изменение пользовательских свойств документа.
+	The spelling dictionary for {language} couldn't be read, so it isn't checked. File: {file}. Reason: {reason}	Не удалось прочитать словарь для языка {language}. Проверка отключена. Файл: {file}. Причина: {reason}
+	{language} (dictionary unreadable)	{language} (словарь недоступен для чтения)
+	Text Size	Размер текста
+	Crop on the page works on unturned pictures: set Rotation to 0° first, or use the crop boxes	Обрезка на странице доступна только для неповёрнутых рисунков. Установите угол поворота 0° или задайте обрезку в полях
+	Folder path	Путь к папке
+	File type	Тип файла
+	No new sources in that file	В файле нет новых источников
+	Imported 1 source	Импортирован 1 источник
+	Imported {n} sources	Импортировано источников: {n}
+	{n} MB	{n} МБ
+	{n} KB	{n} КБ
+	Couldn't get the list of languages: {error}	Не удалось получить список языков: {error}
+	Couldn't install: {error}	Не удалось установить: {error}
+	Only you can turn on downloading: click the button yourself. Agents can install once it is on.	Включить загрузку можете только вы: нажмите кнопку. После этого агенты смогут устанавливать пакеты.
+	Couldn't turn on downloading: {error}	Не удалось включить загрузку: {error}
+	Couldn't remove: {error}	Не удалось удалить: {error}
+	{language} proofing isn't installed.	Средства проверки для языка {language} не установлены.
+	Installing… {percent}%	Установка… {percent}%
+	Install ({size})	Установить ({size})
+	Licence: {licence}. Source: {source}	Лицензия: {licence}. Источник: {source}
+	Installing turns on downloading of fonts and Language packs from GitHub.	При установке включается загрузка шрифтов и языковых пакетов с GitHub.
+	Language packs come from a test source: {source}	Языковые пакеты загружаются из тестового источника: {source}
+	Language packs aren't available in the browser.	Языковые пакеты недоступны в браузере.
+	Language packs need the font store folder, and there is none on this computer.	Для языковых пакетов нужна папка хранилища шрифтов, а на этом компьютере её нет.
+	Getting the list of languages…	Получение списка языков…
+	Get the list of languages again	Получить список языков повторно
+	Installed	Установлено
+	Install	Установить
+	The spelling and hyphenation data WordCraft uses, and their licences.	Словари и правила переноса, которые использует WordCraft, и их лицензии.
+	{language}: {file} (unreadable: {reason})	{language}: {file} (не удалось прочитать: {reason})
+	Spanish (Latin America)	Испанский (Латинская Америка)
+	Spanish (Uruguay)	Испанский (Уругвай)
+	Pages in the range	Страницы в диапазоне
+	Scale to paper size	Масштабировать по размеру бумаги
+	The document or selection changed. Check again to continue.	Документ или выделение изменились. Чтобы продолжить, запустите проверку снова.
+	Not in Dictionary	Нет в словаре
+	Suggestions	Варианты исправления
+	Change…	Заменить…
+	Add to AutoCorrect	Добавить в автозамену
+	AutoCorrect Options…	Параметры автозамены…
+	More options	Дополнительные параметры
+	Change to:	Заменить на:
+	Update check is not supported in the web browser.	В браузере нельзя проверить наличие обновлений.
+	Couldn't save {name}, so it is still open and nothing was lost: {error}	Не удалось сохранить «{name}»: {error}. Документ всё ещё открыт, изменения не потеряны.
+	Current Document	Текущий документ
+	Macro name:	Имя макроса:
+	There are no macros yet. Record one to add it here.	Макросов пока нет. Запишите макрос, чтобы он появился в списке.
+	Run	Выполнить
+	Stop Recording	Остановить запись
+	Record…	Записать…
+	*Bold* and _italic_ as real formatting	Применять полужирное начертание для *текста* и курсив для _текста_
+	Add a period with double-space	Вставлять точку двойным пробелом
+	Built-in Heading styles	Встроенные стили заголовков
+	Set left- and first-indent with tabs and backspaces	Настраивать отступ слева и отступ первой строки клавишами Tab и Backspace
+	Automatically add words to list (First Letter)	Автоматически добавлять слова в список (Первая буква)
+	Automatically add words to list (INitial CAps)	Автоматически добавлять слова в список (ДВе прописные)
+	Bookmarks	Закладки
+	Discard the recovery copy of {name}?	Удалить копию для восстановления «{name}»?
+	This cannot be undone. Your original file stays unchanged.	Это действие нельзя отменить. Исходный файл не изменится.
+	Property names are 1–{max} characters.	Длина имени свойства: от 1 до {max} знаков.
+	Property values are at most {max} bytes.	Размер значения свойства: не более {max} байт.
+	Only text properties can be changed.	Изменять можно только текстовые свойства.
+	Select a property to change.	Выберите свойство для изменения.
+	This document has no custom properties.	В документе нет пользовательских свойств.
+	Text properties only: Word's number, date and yes-no types aren't offered.	Поддерживаются только текстовые свойства. Числа, даты и значения «да/нет» недоступны.
+	{field}, record {n}	{field}, запись {n}
+	Pane Options	Параметры панели
+	Dock Left	Закрепить слева
+	Dock Right	Закрепить справа
+	Float	Открепить
+	Move Pane: {title}	Переместить панель: {title}
+	Resize Pane	Изменить размер панели
+	Page color	Цвет страницы
+	The number must be a divisor of {max}.	Число должно быть делителем {max}.
+	Nothing of this type in the document.	В документе нет элементов этого типа.
+	Corporate Author	Организация-автор
+
+# Russian interface coverage for WordCraft.
+	<<Selection in document>>	<<Выделение в документе>>
+	A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt.	Дополнительный словарь (.dic или текстовый файл), используемый вместе с основным. Если поле пустое, используется custom-dictionary.txt.
+	A window for “{name}” could not be opened, so that document has no window.	Не удалось открыть окно для «{name}». Документ остался без окна.
+	Accept All Changes and Stop Tracking	Принять все изменения и отключить запись исправлений
+	Accept and Move to Next	Принять и перейти к следующему
+	Accessibility findings	Результаты проверки доступности
+	Address part	Часть адреса
+	Address parts	Части адреса
+	After	После
+	Animation effects are turned off because the window is drawn using software rendering.	Анимация отключена, так как окно отрисовывается программно.
+	Applies the next time WordCraft starts.	Вступит в силу при следующем запуске WordCraft.
+	Apply to the whole document	Применить ко всему документу
+	Around	Вокруг
+	Automatically as you type	Автоматически при вводе
+	Before	До
+	Bookmark:	Закладка:
+	Bullet character	Символ маркера
+	Cancel printing	Отменить печать
+	Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there.	Не удалось подтвердить отмену. Возможно, драйвер принтера всё ещё обрабатывает задание. Если оно есть в системной очереди печати, отмените его там.
+	Cap type	Вид окончания линии
+	Change to Level {n}	Изменить на уровень {n}
+	Chart data	Данные диаграммы
+	Chart types	Типы диаграмм
+	Check Again	Проверить снова
+	Check box	Флажок
+	Check for\nUpdates…	Проверить\nобновления…
+	Choose date	Выберите дату
+	Choose item	Выберите элемент
+	Citation Provider	Сервис поиска источников
+	Close\nOutline View	Закрыть\nрежим структуры
+	Comment edits paused. Reopen the comment with the draft.	Редактирование комментария приостановлено. Откройте комментарий с черновиком снова.
+	Connection sites	Точки соединения
+	Content controls	Элементы управления содержимым
+	Context Menu	Контекстное меню
+	Contextual Tabs	Контекстные вкладки
+	Cross-reference text:	Текст перекрёстной ссылки:
+	Custom Properties	Пользовательские свойства
+	Dash type	Тип штриха
+	Default (field language)	По умолчанию (язык поля)
+	Default format saved.	Формат по умолчанию сохранён.
+	Default local file location:	Локальная папка по умолчанию:
+	Define New Bullet…	Настроить новый маркер…
+	Delete All Comments in Document	Удалить все комментарии в документе
+	Delete All Resolved Comments	Удалить все закрытые комментарии
+	Dictionary file:	Файл словаря:
+	Discard recovery copy	Удалить копию для восстановления
+	Display server:	Сервер отображения:
+	Don't show this again	Больше не показывать
+	Download the font. If it comes as a .zip file, unpack it.	Скачайте шрифт. Если он в архиве .zip, распакуйте его.
+	Equation frame	Рамка формулы
+	Exit Focus	Выйти из режима фокусировки
+	Exit Focus (Esc)	Выйти из режима фокусировки (Esc)
+	Field Code	Код поля
+	Field codes	Коды полей
+	Fit\nOne Page	Уместить\nна одной странице
+	Frames and effects	Рамки и эффекты
+	Get the Missing Fonts	Получить недостающие шрифты
+	Get the Missing Fonts…	Получить недостающие шрифты…
+	Gujarati	Гуджарати
+	Hidden text is not shown unless you display it.	Скрытый текст виден только при включённом отображении.
+	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.\nAn installed Language pack is used after this folder.	Файлы Hunspell .aff и .dic в этой папке (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) имеют приоритет над системными.\nУстановленный языковой пакет используется после этой папки.
+	Ignore Once	Пропустить один раз
+	Indent from left	Отступ слева
+	Inserted	Вставлено
+	Inverse	Инверсия
+	Language data	Языковые данные
+	Languages	Языки
+	Lasso selection	Выделение лассо
+	Layout & Properties	Макет и свойства
+	Linux display server	Сервер отображения Linux
+	Mark the whole document as:	Пометить весь документ как:
+	Markdown Source	Исходный текст Markdown
+	Markdown Source takes up to 2 MB of text	Редактор исходного Markdown принимает не более 2 МБ текста
+	Missing fonts	Недостающие шрифты
+	Mouse wheel scroll speed:	Скорость прокрутки колёсиком мыши:
+	Navigation views	Режимы навигации
+	Next sheet	Следующий лист
+	No line	Без линии
+	None of the fonts this document is missing can be downloaded free of charge from their publisher.	Ни один из недостающих в документе шрифтов нельзя бесплатно скачать у издателя.
+	Number of columns	Количество столбцов
+	Number of rows	Количество строк
+	Object frame	Рамка объекта
+	Old menu keys	Старые клавиши доступа к меню
+	On X11, the touchpad follows the mouse wheel speed.	В X11 скорость прокрутки тачпада совпадает со скоростью прокрутки колёсиком мыши.
+	Open, and Save As for a document you have not saved yet, start in this folder.	В этой папке открываются диалоги «Открыть» и «Сохранить как» для ещё не сохранённого документа.
+	Order	Порядок
+	Own name and code	Самоназвание и код
+	Pages per sheet	Страниц на листе
+	Paragraph Tools	Инструменты абзаца
+	Paragraph\nTools	Инструменты\nабзаца
+	Pick a template on the desktop app	Выберите шаблон в настольном приложении
+	Pick the font files:	Выберите файлы шрифтов:
+	Picked objects	Выбранные объекты
+	Picture border	Граница рисунка
+	Picture source	Источник рисунка
+	Preferred width	Предпочтительная ширина
+	Previous sheet	Предыдущий лист
+	Printing cancelled. Nothing was sent to the printer.	Печать отменена. На принтер ничего не отправлено.
+	Provider	Поставщик
+	Put the caret in a table first.	Сначала поставьте курсор в таблицу.
+	Recipients	Получатели
+	Record	Запись
+	Records	Записи
+	Reject All Changes and Stop Tracking	Отклонить все изменения и отключить запись исправлений
+	Reject and Move to Next	Отклонить и перейти к следующему
+	Removed {count} documents from the recent list	Из списка недавних удалено документов: {count}
+	Removed {name} from the recent list	«{name}» удалён из списка недавних документов
+	Reopen this comment to recover its draft.	Чтобы восстановить черновик, откройте этот комментарий снова.
+	Repeated word	Повтор слова
+	Row height is	Высота строки
+	Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept.	Сохранено. Изменения в режиме форматирования потребовали заново записать Markdown, поэтому исходное оформление разметки не сохранилось.
+	Screen only. Document backgrounds, printing and exports keep their colours. Dark page and explicit Read Mode colours take precedence.	Только для экрана. Цвет фона документа, печать и экспорт не меняются. Тёмная страница и явно заданные цвета режима чтения имеют приоритет.
+	Screen only. Subpixel smoothing makes the edges of page text finer sideways, with faint colour in them, and takes longer to draw. Printing and exports are unchanged.	Только для экрана. Субпиксельное сглаживание делает края букв чётче по горизонтали, но может добавить лёгкий цветной оттенок и замедлить отрисовку. Печать и экспорт не меняются.
+	Screen paper color:	Цвет бумаги на экране:
+	Screen text smoothing:	Сглаживание текста на экране:
+	Scrolling	Прокрутка
+	Select a shape, text box or drawing canvas to format it.	Выберите фигуру, текстовое поле или полотно для рисования, чтобы настроить оформление.
+	Separate text with	Разделить текст с помощью
+	Sepia	Сепия
+	Set the colors in the Text Pane to use custom colors.	Чтобы задать свои цвета, измените их в области текста.
+	Shape color	Цвет фигуры
+	Sheet {page} of {pages}	Лист {page} из {pages}
+	Sheets	Листы
+	Show {row}	Показать: {row}
+	Shown as {fonts} · {publisher}	Используемые шрифты: {fonts} · {publisher}
+	Shown in substitute fonts. Click for details.	Используются заменяющие шрифты. Нажмите, чтобы узнать подробности.
+	Solid line	Сплошная линия
+	Specify height	Задать высоту
+	Status bar	Строка состояния
+	Status bar count:	Счётчик в строке состояния:
+	Status count	Счётчик в строке состояния
+	Stop color	Цвет градиентной точки
+	Stop recording first	Сначала остановите запись
+	Style Color	Цветовой стиль
+	Style Sets	Наборы стилей
+	Symbol…	Символ…
+	Table direction	Направление таблицы
+	Table gridlines	Сетка таблицы
+	Table styles are edited from Table Design.	Стили таблиц редактируются на вкладке «Конструктор таблиц».
+	Task Panes	Области задач
+	Tell me when a document's missing fonts can be downloaded	Сообщать, когда можно скачать недостающие в документе шрифты
+	Template	Шаблон
+	Text box frame	Рамка текстового поля
+	Text cursor	Текстовый курсор
+	Text direction	Направление текста
+	Text in a missing font is shown in another font, so it may not look as it was written. The downloads are free of charge.	Текст с недостающим шрифтом отображается другим шрифтом и может выглядеть иначе. Скачать шрифты можно бесплатно.
+	Text wrapping	Обтекание текстом
+	That place is no longer in the document.	Это место больше не существует в документе.
+	The comment was removed. Its draft could not be saved.	Комментарий удалён. Сохранить его черновик не удалось.
+	The document changed while the file dialog was open.	Документ изменился, пока был открыт диалог выбора файла.
+	The preview could not be drawn	Не удалось построить предварительный просмотр
+	Then add it to WordCraft	Затем добавьте шрифт в WordCraft
+	This comment is resolved. Reopen it to save the draft.	Комментарий закрыт. Откройте его снова, чтобы сохранить черновик.
+	This document has content Markdown can't hold. Changing the text here removes it; one Undo afterwards brings it back.	В документе есть содержимое, которое Markdown не поддерживает. Если изменить текст здесь, это содержимое исчезнет. Чтобы вернуть его, отмените изменение.
+	Touchpad scroll speed:	Скорость прокрутки тачпадом:
+	Turning object	Поворот объекта
+	Type a size in any unit, such as 3 cm or 300 px.	Введите размер в любой единице, например 3 cm или 300 px.
+	Use a key combination with Ctrl, Alt or a function key.	Используйте сочетание клавиш с Ctrl, Alt или функциональной клавишей.
+	Vertical alignment	Выравнивание по вертикали
+	Word template	Шаблон Word
+	You can also right-click the count in the status bar to change it.	Чтобы изменить счётчик, можно также щёлкнуть по нему правой кнопкой мыши.
+	Zoom to	Масштаб
+	set your name in File › Options	укажите имя в меню «Файл › Параметры»
+	{chars} characters	Знаков: {chars}
+	{chars} characters (no spaces)	Знаков без пробелов: {chars}
+	{selected} of {chars} characters	Выделено знаков: {selected} из {chars}
+	{selected} of {chars} characters (no spaces)	Выделено знаков без пробелов: {selected} из {chars}
