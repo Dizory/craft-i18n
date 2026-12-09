@@ -3117,3 +3117,297 @@ spacing	Open	Свободный
 	Variable fonts	Вариативные шрифты
 	What's New	Что нового
 	Whole words only	Только слова целиком
+
+# Additional Russian translations found by the interface audit.
+	0 picks a free port; AI apps find it by themselves	При значении 0 выбирается свободный порт, и приложения с ИИ находят его автоматически
+	@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}	@{login}: {prs}, {commits}, строки +{added} / −{deleted} (Δ {delta}), двоичные файлы +{binAdded} / −{binDeleted}, {first} – {last}
+	A ( needs a closing )	Нет закрывающей скобки «)» для «(»
+	A ) has no ( before it	Нет открывающей скобки «(» перед «)»
+	A [ needs a closing ]	Нет закрывающей скобки «]» для «[»
+	A \\ must be followed by a character it can escape	После обратной косой черты нужен символ, который можно экранировать
+	A group name must be a word, used once	Имя группы должно состоять из одного слова и не повторяться
+	A number between {low} and {high} is required. Closest value inserted.	Требуется число от {low} до {high}. Подставлено ближайшее допустимое значение.
+	A range of a [ ] class must go up, as in [a-z]	Диапазон в классе [ ] должен идти по возрастанию, как в [a-z]
+	A repeat count is a number, a number and a comma, or two numbers with the first not above the second	Укажите число повторений: одно число, число с запятой или два числа, второе из которых не меньше первого
+	A value between {low} and {high} is required. Closest value inserted.	Требуется значение от {low} до {high}. Подставлено ближайшее допустимое значение.
+	AI apps such as Claude can open, edit and save documents in this window while ArtCraft Launcher › Settings › AI agents › Let AI agents use Craft apps is on. Only programs on this computer can connect.	Приложения с ИИ, например Claude, могут открывать, редактировать и сохранять документы в этом окне, если в ArtCraft Launcher включён доступ ИИ-агентов к приложениям Craft. Подключаться могут только программы на этом компьютере.
+	Agents can connect on 127.0.0.1:{port}.	Агенты могут подключаться по адресу 127.0.0.1:{port}.
+	Agents can't connect: Allow Agent Control is off in the preferences file.	Агенты не могут подключиться: доступ агентов отключён в файле настроек.
+	Agents can't connect: the control port {port} is outside 0 to 65535.	Агенты не могут подключиться: порт {port} вне диапазона от 0 до 65535.
+	Agents can't connect: the token file could not be written: {error}	Агенты не могут подключиться: не удалось записать файл токена: {error}
+	Agents can't connect: {app} has no settings folder (no home folder).	Агенты не могут подключиться: у {app} нет папки настроек, так как не найдена домашняя папка.
+	All Classes	Все классы
+	All Scripts	Все системы письма
+	Allow Agent Control	Разрешить управление агентам
+	An opening brace needs a closing brace	Нет закрывающей фигурной скобки
+	An opening bracket needs a closing bracket	Нет закрывающей квадратной скобки
+	Any Kind	Любой тип
+	Any Number of Characters	Любое число символов
+	Any Single Character	Любой один символ
+	Ask to open {app}	Запросить открытие {app}
+	At	Позиция
+	Auto-Collapse Iconic Panels	Автоматически сворачивать панели до значков
+	Back-references (\\1) work in Replace with, not in Find what	Обратные ссылки (\\1) работают в поле «Заменить на», но не в поле «Найти»
+	Back-references and look-around are not supported	Обратные ссылки и проверки контекста не поддерживаются
+	Bengali	Бенгальское письмо
+	Blackletter	Готические
+	By	На
+	Caps Only	Только прописные
+	Case	Регистр
+	Choose a workspace	Выберите рабочую область
+	Clear Similar Fonts	Сбросить фильтр похожих шрифтов
+	Click to sort.	Нажмите для сортировки.
+	Clipped to the layer below	Обрезано по нижнему слою
+	Close panel window	Закрыть окно панели
+	Collapse (Alt-click: all groups)	Свернуть (Alt + щелчок: все группы)
+	Collapse Class and Tag List	Свернуть список классов и меток
+	Collapse column to icons	Свернуть столбец до значков
+	Collapse to Icons	Свернуть до значков
+	Collapse {row}	Свернуть {row}
+	Column divider	Разделитель столбцов
+	Control Port	Порт управления
+	Couldn't listen on 127.0.0.1:{port}: {error}	Не удалось открыть порт 127.0.0.1:{port}: {error}
+	Couldn't publish the agent connection: {error}	Не удалось опубликовать параметры подключения для агентов: {error}
+	Counts go up to {max}	Максимальное число: {max}
+	Decibels	Децибелы
+	Decorative	Декоративные
+	Degrees	Градусы
+	Density:	Плотность:
+	Devanagari	Деванагари
+	Drag its edge to resize it.	Чтобы изменить размер, перетащите край.
+	Drag to move the column.	Перетащите, чтобы переместить столбец.
+	East Asian	Восточноазиатские
+	End	Конец
+	Expand (Alt-click: all groups)	Развернуть (Alt + щелчок: все группы)
+	Expand Panels	Развернуть панели
+	Expand column	Развернуть столбец
+	Expand {row}	Развернуть {row}
+	Favorite {row}	Добавить {row} в избранное
+	Feet	Футы
+	Feet & Inches	Футы и дюймы
+	Figures	Рисунки
+	Filter by class	Фильтр по классу
+	Filtering {filters}	Фильтры: {filters}
+	Folder agents can open from	Папка, из которой агенты могут открывать файлы
+	Folder agents can save to	Папка, в которую агенты могут сохранять файлы
+	Folder unavailable	Папка недоступна
+	Frames	Кадры
+	Frames/Second	Кадров в секунду
+	Fuchsia	Фуксия
+	GitHub's request limit was reached. Try again later.	Достигнут лимит запросов GitHub. Повторите попытку позже.
+	Gurmukhi	Гурмукхи
+	Gutter	Переплёт
+	Ha	га
+	Handwritten	Рукописные
+	Hardness:	Жёсткость:
+	Heavy	Сверхжирный
+	Hex color	Цвет в формате HEX
+	Hide Font Classes	Скрыть классы шрифтов
+	Hide bar	Скрыть панель
+	Hide styles	Скрыть стили
+	Highlight click	Подсвечивать щелчок
+	History Brush Source	Источник архивной кисти
+	Hold {chord}	Удерживайте {chord}
+	Horizontal guide	Горизонтальная направляющая
+	If you have the font file, add it with Add Font… at the end of this list.	Если у вас есть файл шрифта, выберите «Добавить шрифт…» в конце списка.
+	Indent Leading Spaces	Преобразовать начальные пробелы в отступы
+	Indents to Leading Spaces	Преобразовать отступы в начальные пробелы
+	Indigo	Индиго
+	Justify low	По ширине с минимальным растяжением
+	Kannada	Каннада
+	Latin	Латиница
+	Legal - Half	Половина Legal
+	Letter - Half	Половина Letter
+	License	Лицензия
+	Licenses	Лицензии
+	Lines/Centimetre	Линий/см
+	Lines/Inch	Линий/дюйм
+	Lining	Прописные цифры
+	Lock {row}	Заблокировать {row}
+	Malayalam	Малаялам
+	Managed by the launch options (--control).	Управляется параметрами запуска (--control).
+	Maximize Frame	Развернуть рамку
+	Metres	Метры
+	Millimetres	Миллиметры
+	Milliseconds	Миллисекунды
+	Minutes	Минуты
+	Mixed	Разные значения
+	Monospace	Моноширинные
+	More ({row})	Другие действия ({row})
+	More actions	Другие действия
+	Move Panel To	Переместить панель в
+	Move bar	Переместить панель
+	Move panel column	Переместить столбец панелей
+	Move panel window	Переместить окно панели
+	Move tab group	Переместить группу вкладок
+	Multiple	Несколько
+	Next row	Следующая строка
+	No favorite fonts yet: click the star beside a font to add it.	Избранных шрифтов пока нет. Нажмите на звёздочку рядом со шрифтом, чтобы добавить его.
+	No findings	Ничего не найдено
+	No similar fonts: the current font doesn't say what it looks like.	Похожие шрифты не найдены: у текущего шрифта нет сведений о начертании.
+	Not set: the system's choice	Не задано: определяет система
+	Nothing before the repeat (*, +, ? or a count)	Перед знаком повтора (*, +, ? или числом) нет выражения
+	Odia	Одия
+	Off: turn on AI agents in ArtCraft Launcher › Settings › AI agents.	Отключено. Включите ИИ-агентов в настройках ArtCraft Launcher.
+	Oldstyle	Старостильные цифры
+	Open path	Открыть расположение
+	Outline edges	Контуры границ
+	Page text	Текст страницы
+	Pane options	Параметры области
+	Panel Menu	Меню панели
+	Part of	Часть
+	Pasteboard	Монтажная область
+	Per Inch	На дюйм
+	Pick by	Выбор по
+	Pin bar position	Закрепить положение панели
+	Pixels/Centimetre	Пикселей/см
+	Pixels/Inch	Пикселей/дюйм
+	Prev	Назад
+	Previous row	Предыдущая строка
+	Rating of {name}	Оценка {name}
+	Recording	Запись
+	Rendering…	Отрисовка…
+	Reset bar position	Сбросить положение панели
+	Restore Frame	Восстановить рамку
+	Sample	Образец
+	Sans Serif	Без засечек
+	Screenshot	Снимок экрана
+	Seafoam	Цвет морской пены
+	Search and select fonts	Поиск и выбор шрифтов
+	Seconds	Секунды
+	Select {name}	Выбрать {name}
+	Separate Paragraphs	Разделить абзацы
+	Serif	С засечками
+	Set {row} as History Brush Source	Использовать {row} как источник архивной кисти
+	Show Font Classes	Показать классы шрифтов
+	Show Variable Fonts	Показать вариативные шрифты
+	Show favorite fonts	Показать избранные шрифты
+	Show fonts similar to {row}	Показать шрифты, похожие на {row}
+	Show similar fonts	Показать похожие шрифты
+	Show styles	Показать стили
+	Show variable fonts	Показать вариативные шрифты
+	Similar fonts	Похожие шрифты
+	Slab Serif	С брусковыми засечками
+	Slider	Ползунок
+	Slow	Медленно
+	Soft gray	Мягкий серый
+	Soft green	Мягкий зелёный
+	Statement	Формат Statement
+	Still rendering…	Отрисовка ещё идёт…
+	Strict Export Report	Отчёт о строгом экспорте
+	Studio handbook	Руководство по Studio
+	Success	Готово
+	Telugu	Телугу
+	The Find what text is longer than {max} characters	Текст в поле «Найти» превышает {max} символов
+	The app	Приложение
+	The expression is too big	Выражение слишком большое
+	The font list is ready.	Список шрифтов загружен.
+	The newest {shown} of {total}	Показаны последние {shown} из {total}
+	The picture could not be made	Не удалось создать изображение
+	The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded.	{app} не удалось прочитать в файле настроек значения для {paths}. Эти параметры сброшены, остальные настройки загружены.
+	The thumbnail could not be made	Не удалось создать миниатюру
+	This flag is not supported	Этот флаг не поддерживается
+	This wildcard pattern can't be searched for	Нельзя выполнить поиск по этому шаблону с подстановочными знаками
+	Top left	Вверху слева
+	Top right	Вверху справа
+	US Business Card	Визитка США
+	Unit	Единица измерения
+	Unreadable	Не читается
+	Variable	Вариативный
+	Vertical guide	Вертикальная направляющая
+	Visibility {row}	Видимость {row}
+	Warm cream	Тёплый кремовый
+	When {app} is closed	После закрытия {app}
+	Work without a window	Работать без окна
+	Yards	Ярды
+	[ ] needs at least one character	Между скобками [ ] должен быть хотя бы один символ
+	[{from}-{to}] is not in ascending order	Диапазон [{from}-{to}] не в порядке возрастания
+	a shape inside a drawing canvas is placed by the canvas	положение фигуры внутри полотна задаётся полотном
+	artboard, canvas	монтажная область, полотно
+	background, bg	фон, задний план
+	by {developer}	Автор: {developer}
+	center, centre	центр, по центру
+	color, colour	цвет, окраска
+	duplicate, clone	дублировать, копировать
+	eyedropper, dropper	пипетка, взять цвет
+	font '{family}' is not installed; text may render using a fallback face	Шрифт «{family}» не установлен; текст может отображаться запасным шрифтом
+	font, typeface	шрифт, гарнитура
+	gray, grey	серый, серая шкала
+	grayscale, greyscale	оттенки серого, градации серого
+	image, picture, photo, img, bitmap	изображение, рисунок, фото, растр
+	not in Read Mode	недоступно в режиме чтения
+	not in a protected document	недоступно в защищённом документе
+	not with tracked changes	недоступно при записи исправлений
+	only floating connectors in the body text can be glued	закреплять можно только плавающие соединители в основном тексте
+	only for Markdown (.md) files	только для файлов Markdown (.md)
+	only in Markdown Source	только при просмотре исходного текста Markdown
+	opacity, transparency	непрозрачность, прозрачность
+	picked	выбрано
+	preferences, settings, prefs	настройки, параметры
+	reflect, flip	отразить, перевернуть
+	rejected	отклонено
+	remove, delete, erase, clear	убрать, удалить, стереть, очистить
+	rotate, turn, spin	повернуть, вращать
+	scale, resize	масштабировать, изменить размер
+	swatch, palette	образец цвета, палитра
+	text, type	текст, ввод
+	trace, vectorize	трассировать, векторизовать
+	unite, combine	объединить, совместить
+	v{running} to {version}	С версии {running} до {version}
+	zoom, magnify	масштаб, увеличить
+	{app} can't find “{text}”.	Не удалось найти «{text}» в {app}.
+	{app} keeps retrying; until a save succeeds, preference changes are lost when it closes.	{app} продолжает попытки сохранения. Если закрыть приложение до успешного сохранения, изменения настроек будут потеряны.
+	{app} updated to {version}.	{app} обновлено до версии {version}.
+	{app} {running} follows the version chosen in the launcher, so it does not update itself.	Версия {app} {running} выбрана в программе запуска, поэтому автообновление отключено.
+	{app} {running} is the newest version.	Установлена последняя версия {app}: {running}.
+	{app} {version} is available with the latest features and bug fixes.	Доступно обновление {app} до версии {version} с новыми функциями и исправлениями.
+	{columns}x{rows} Table	Таблица {columns} × {rows}
+	{count} is not a valid count	Недопустимое количество: {count}
+	{c} of {n}{more}	{c} из {n}{more}
+	{distance} above centre	На {distance} выше центра
+	{distance} below centre	На {distance} ниже центра
+	{distance} left of centre	На {distance} левее центра
+	{distance} right of centre	На {distance} правее центра
+	{family} isn't installed on this computer, so its text is shown in {face}. Line breaks and page count can differ from where the document was made.	Шрифт {family} не установлен на этом компьютере. Вместо него используется {face}. Разрывы строк и число страниц могут отличаться от исходного документа.
+	{field} must be from {min} to {max}	Значение поля «{field}» должно быть от {min} до {max}
+	{label} label	Метка: {label}
+	{label} options	Параметры: {label}
+	{name}  {size} all	{name}  {size} со всех сторон
+	{name} (missing)	{name} (отсутствует)
+	{name} in degrees	{name} в градусах
+	{name} margins	Поля: {name}
+	{name} opacity	Непрозрачность: {name}
+	{name} vertical	{name} по вертикали
+	{n} cm	{n} см
+	{n} col	Столбцы: {n}
+	{n} dB	{n} дБ
+	{n} fps	{n} кадр/с
+	{n} fr	Кадры: {n}
+	{n} ft	{n} фут.
+	{n} hyphens	Переносы: {n}
+	{n} in	{n} дюйм.
+	{n} letters	Буквы: {n}
+	{n} lpcm	{n} лин./см
+	{n} lpi	{n} лин./дюйм
+	{n} match	Совпадения: {n}
+	{n} matches	Совпадения: {n}
+	{n} min	{n} мин
+	{n} mm	{n} мм
+	{n} ms	{n} мс
+	{n} of {total}	{n} из {total}
+	{n} pica	{n} пика
+	{n} ppcm	{n} пикс./см
+	{n} ppi	{n} пикс./дюйм
+	{n} px	{n} пикс.
+	{n} yd	{n} ярд.
+	{n}/in	{n}/дюйм
+	{shown} of {n} results. Keep typing to narrow them.	Показаны {shown} из {n} результатов. Продолжайте вводить запрос, чтобы уточнить поиск.
+	{tab}, modified	{tab}, есть изменения
+	{title} settings	Настройки: {title}
+	{title} — Edited	{title} — изменено
+	{width} × {height} at {x}, {y}	{width} × {height}, позиция {x}, {y}
+	…and {n} more	…и ещё {n}
+	+Bin	+двоичные
+	+LOC	+строки
+	−LOC	−строки
+	ΔLOC	Δ строк
